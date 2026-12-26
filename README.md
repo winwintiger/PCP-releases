@@ -19,7 +19,7 @@ Windows PC의 보안 상태를 점검해 점수와 조치 방법을 보여 주�
 이 앱에는 코드 서명이 없어 Windows SmartScreen이 "알 수 없는 게시자"라고 경고할 수 있습니다. 실행하기 전에 내려받은 파일이 이 저장소의 것과 같은지 확인하세요. PowerShell에서 아래 명령을 실행해 나온 값이, 함께 올려 둔 `.sha256` 파일의 값과 같아야 합니다.
 
 ```powershell
-Get-FileHash .\pcp-0.2.0-x64.zip
+Get-FileHash .\pcp-*-x64.zip
 ```
 
 ## 개인 정보
