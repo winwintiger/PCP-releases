@@ -1,6 +1,7 @@
 {
-    "version":  "0.2.1",
+    "version":  "0.3.0",
     "date":  "2026-12-26",
-    "summary":  "그래픽 오류가 나도 앱이 꺼지지 않게 고쳤습니다.",
-    "sha256":  "f8079e80ddc83a87612c9e225d59ff5ca184b1ae6c1f99ada0bd0ab8eb036fc8"
+    "summary":  "백신이 꺼진 때를 기록하고 바로 알리며, 앱 안에서 업데이트할 수 있습니다.",
+    "sha256":  "bcf2f8397a4dc3cdc3fe2a12f3e308011acb874572178cc0ee7d51fd78a5e2ed",
+    "signature":  "554b0974fa6364592ef9a8da163cf87e5df4d6f2dbf187671b0434d5f7f80af20de83f0263cd67e7f44f4b83ba32c1fe42c0a9486927f1503c6a799566a7bed7"
 }
