@@ -1,7 +1,7 @@
 {
-    "version":  "0.4.0",
+    "version":  "0.5.0",
     "date":  "2026-12-27",
-    "summary":  "점검하지 않는 동안 있었던 의심스러운 일과, 계정과 원격 제어 프로그램을 점검합니다.",
-    "sha256":  "15ca1ed5e2cc0e585824784e45d90e734dc4bca8967ba02fde50801d8c85e7d3",
-    "signature":  "f4d29d734252840d8d19d10c3604206cc0f6487a09691e929a9688ee4889b8ffeaa69d9dbb514946cc56c0da0ed47b02d15e52134088682bc4b57bb3e2ba102b"
+    "summary":  "인터넷에 연결된 프로그램을 점검하고, 탭을 묶어 첫 화면에 지금 할 일을 모았습니다.",
+    "sha256":  "fd38dc88107307698e0ae6326203cc55ba5cbc6c29cfdfc951a0b6c797517d78",
+    "signature":  "139ca77094bd9acc2091bb487186d9edc748071b32b03c127cc71d699aaa29c5de5aade9c314d7df9181d4ec5cf026661ce855f24984479eef0611f7ae1ebf43"
 }
